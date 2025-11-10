@@ -1,0 +1,5 @@
+psutil
+matplotlib
+numpy
+nvidia-ml-py
+

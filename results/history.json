@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": 1762509771.7115421,
+    "workload": "mixed",
+    "threads": 12,
+    "ops_per_sec": 163.87056297895327,
+    "duration_s": 120.0
+  }
+]

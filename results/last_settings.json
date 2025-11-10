@@ -1,0 +1,7 @@
+{
+  "workload": "mixed",
+  "threads_mode": "custom",
+  "threads": 120,
+  "duration": 10.0,
+  "theme": "light"
+}

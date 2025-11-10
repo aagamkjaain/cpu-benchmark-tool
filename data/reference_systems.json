@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Intel Core i7-8700K",
+    "ops_per_sec_per_core": 12000.0,
+    "notes": "6 cores / 12 threads, desktop"
+  },
+  {
+    "name": "AMD Ryzen 7 3700X",
+    "ops_per_sec_per_core": 11000.0,
+    "notes": "8 cores / 16 threads, desktop"
+  },
+  {
+    "name": "Intel Xeon Gold 6140",
+    "ops_per_sec_per_core": 8000.0,
+    "notes": "server CPU"
+  },
+  {
+    "name": "Raspberry Pi 4 (Broadcom)",
+    "ops_per_sec_per_core": 1500.0,
+    "notes": "ARM SoC"
+  }
+]
